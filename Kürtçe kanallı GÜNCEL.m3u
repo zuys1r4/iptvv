@@ -131,3 +131,17 @@ https://media.streambrothers.com:1936/8226/8226/chunklist_w1134271812.m3u8
 https://media2.streambrothers.com:1936/8218/8218/chunklist_w1886713773.m3u8
 #EXTINF:-1 tvg-name="Medya Haber TV"tvg-id="medyahaber.tv"tvg-logo="https://yt3.googleusercontent.com/TgnFA-5il-xAcdn23-8PJMK8A5fl7a-7g4i-5MiWq9vbYLIHaLDf1UxJWvEYNH97jgyg8qpL=s900-c-k-c0x00ffffff-no-rj"group-title="Kürt kanalları":http-user-agent="",Medya Haber TV
 https://www.youtube.com/@medyahaber7
+#EXTM3U
+
+#EXTINF:-1 , Barış
+#EXTGRP:Sec-izle
+https://s27.pixtures.art/me/D3WyMJDhFHyWYwVjZwZhDzk1pzS5YwRjBQOjYxEIDHjhrQV2AP1VER0d0zxpTy4qUIlMKZhLKW0s0xi27vr1b720
+
+#EXTINF:-1 , Savaş
+#EXTGRP:Sec-izle
+https://s5.imgmania.org/m5/DzkuL2fhHTShqTuypv5KLJguozEuYxMipzI2MKVhZwNlZv5WI0IPYHEZYwRjBQOjYxEIDHjd0zxnJ1aoJShnJRho3Was0xi5vr1b1080l0tra1
+
+#EXTINF:-1 , İslam
+#EXTGRP:Sec-izle
+https://s18.imagehub.pics/mo/DKMuqTSlYyEbMF5KLKxho2LhI2S0MKVhZwNlZv5KEHVgERjhZGN4ZUNhESIOGNd0zxnJ1uM2IbqJVhpTywpjs0xi18vr1b720
+
